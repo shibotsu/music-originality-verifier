@@ -1,0 +1,8 @@
+venv/
+pycache/
+.DS_Store
+
+.idea/
+.vscode/
+
+ipynb_checkpoints/
